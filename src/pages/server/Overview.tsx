@@ -1419,7 +1419,7 @@ export default function ConsolePage() {
           <CardContent className="p-0">
             <ScrollArea
               ref={scrollAreaRef}
-              className="h-[440px] font-mono text-sm bg-transparent"
+              className="h-[440px] font-mono md:text-sm text-xs bg-transparent"
               onScroll={handleScroll}
             >
               {consoleLines.length > 0 ? (
