@@ -974,7 +974,7 @@ export default function StorePage() {
           {bundleStatus?.mantleBundleCard === true && (
           <div className="border border-th-line rounded-lg bg-transparent">
             <div className="p-4">
-              <div className="flex items-center justify-between gap-4">
+              <div className="flex sm:flex-row flex-column items-center justify-between gap-4">
                 <p className="text-sm text-th-muted">
                   Looking for more performance? <strong className="text-white">Mantle</strong> offers
                   dedicated French infrastructure with native Intel Xeon performance and NVMe storage.
