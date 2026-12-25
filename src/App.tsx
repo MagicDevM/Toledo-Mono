@@ -160,7 +160,7 @@ class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundarySta
   render(): ReactNode {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-gray-50 flex items-center justify-center md:p-4 p-2">
           <Card className="w-full max-w-md">
             <CardHeader>
               <div className="flex items-center gap-2">
