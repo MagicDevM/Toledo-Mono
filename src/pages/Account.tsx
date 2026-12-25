@@ -757,7 +757,7 @@ const AccountPage = () => {
                             </div>
                             <div className="flex flex-wrap gap-x-4 gap-y-1 mt-1 text-xs text-th-muted">
                               {session.ip && (
-                                <span className="flex items-center gap-1">
+                                <span className="flex items-center break-all gap-1">
                                   <Globe className="w-3 h-3" />
                                   {session.ip}
                                 </span>
