@@ -694,7 +694,7 @@ export default function DailyRewardsPage() {
                 <RefreshCw className="w-6 h-6 animate-spin text-th-muted" />
               </div>
             ) : leaderboard && leaderboard.length > 0 ? (
-              <div className="space-y-1">
+              <div className="space-y-1 overflow-x-auto">
                 <div className="grid grid-cols-12 text-xs text-th-muted px-4 py-2">
                   <div className="col-span-1">#</div>
                   <div className="col-span-5">User</div>
